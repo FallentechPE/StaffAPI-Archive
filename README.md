@@ -1,0 +1,2 @@
+# StaffRanks
+Staff Ranks API

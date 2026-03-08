@@ -1,0 +1,9 @@
+---
+local: false
+database:
+  host:
+  user:
+  pass:
+  dbname: staff
+  port: 3306
+...

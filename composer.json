@@ -1,0 +1,27 @@
+{
+    "name": "fallentech/staffapi",
+    "description": "staffapi",
+    "type": "library",
+    "license": "GPL-3.0-only",
+    "autoload": {
+        "psr-0": {
+            "Fallentech\\Staffapi\\": "src/"
+        }
+    },
+	"config": {
+		"platform": {
+			"php": "8.1"
+		},
+		"sort-packages": true
+	},
+    "minimum-stability": "dev",
+    "require": {
+		"ext-pmmpthread": "*",
+		"ext-mysqli": "*"
+	},
+	"require-dev": {
+		"php": "^8.0",
+		"pocketmine/pocketmine-mp": "^5.3.0",
+		"phpstan/phpstan": "1.12.7"
+	}
+}
